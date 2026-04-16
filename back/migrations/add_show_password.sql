@@ -1,0 +1,1 @@
+ALTER TABLE projects ADD COLUMN show_password BOOLEAN DEFAULT FALSE AFTER password;
